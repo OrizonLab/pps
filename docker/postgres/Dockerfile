@@ -8,6 +8,6 @@
 # hautes ou critiques (bibliothèque standard Go ancienne). Le conteneur
 # tourne directement sous l'utilisateur postgres, sans jamais être root.
 
-FROM postgres:18.6-alpine3.24@sha256:77f585114c32fbca283dc835b0596f4e52b51b4c6662d7810b2f4084f60a1873
+FROM postgres:19.0-alpine3.24@sha256:cac45fb483caee3668946088a1c0532db89d5285c28dbfeac889b4068296e06f
 RUN rm -f /usr/local/bin/gosu
 USER postgres
