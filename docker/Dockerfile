@@ -11,7 +11,7 @@
 # de suivre la bonne variante ; l'empreinte fige l'image exacte.
 # À mettre à jour en même temps que rust-toolchain.toml (même version), sinon
 # rustup télécharge une autre toolchain pendant la construction.
-FROM rust:1.99.0-trixie@sha256:81015672d6939b0265f09adf96d5de125482bb1330106076956b0518e74edc90 AS chef
+FROM rust:1.100.1-trixie@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f AS chef
 RUN cargo install cargo-chef --locked --version 0.1.78
 WORKDIR /app
 
